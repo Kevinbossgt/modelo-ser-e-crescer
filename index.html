@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ser e Crescer · exemplo de site</title>
+<meta name="claude:search" content="Exemplo de site para uma clínica de psicologia e psicopedagogia infantil em São Vicente. A pessoa rola a página e vê um quebra-cabeça montar-se sozinho, cartões que se sobrepõem, faixas infinitas e uma trepadeira que cresce entre os passos. Tem lista de sinais que monta uma mensagem de WhatsApp, equipa, perguntas frequentes e contacto. Visual creme com verde-sálvia e laranja, estilo landing page moderna.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFDF7,#1C2119);--bg2:light-dark(#FDF7DB,#262D22);--ink:light-dark(#333333,#F2EEE4);--soft:light-dark(#5b5b56,#c9c4b8);--sage:#4F6C3E;--sage2:#779467;--leaf:#B5B870;--teal:#5C8C7B;--or:#E77C2C;--or2:#D25525;--card:light-dark(#ffffff,#2b3327);--line:light-dark(#ece6cf,#3a4434)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.2vw,44px)}h3{font-size:clamp(19px,2vw,23px)}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--or2);color:#fff;font:700 17px "Plus Jakarta Sans",sans-serif;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--sage);box-shadow:inset 0 0 0 2px var(--sage)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:800 22px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.logo b{color:var(--sage2)}.logo i{font-style:normal;color:var(--or)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;font-weight:500;font-size:15px}
+nav ul a{text-decoration:none}nav .btn{min-height:44px;font-size:15px;padding:0 18px}
+@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#topo" aria-label="Ser e Crescer, início"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M3 21C9 15 18 11 31 9" stroke="#779467" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="10" cy="11" rx="5" ry="2.4" transform="rotate(-35 10 11)" fill="#E77C2C"/><ellipse cx="18" cy="7" rx="5" ry="2.4" transform="rotate(-50 18 7)" fill="#B5B870"/><ellipse cx="25" cy="5" rx="4.5" ry="2.2" transform="rotate(-20 25 5)" fill="#5C8C7B"/><ellipse cx="17" cy="16" rx="4.5" ry="2.2" transform="rotate(15 17 16)" fill="#779467"/></svg><span><b>Ser</b>&amp;<i>Crescer</i></span></a>
+<ul><li><a href="#portas">Para quem</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#equipe">Equipe</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+<a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar.">Agendar no WhatsApp</a>
+</div></nav>
+
+<style>
+#topo{height:290vh;position:relative}
+.hero{position:sticky;top:72px;height:calc(100vh - 72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;max-width:1240px;margin:0 auto;padding:0 20px}
+.hero h1{font-size:clamp(32px,4.6vw,54px);font-weight:800}
+.hero p{font-size:clamp(16px,1.5vw,19px);color:var(--soft);max-width:520px;margin:18px 0 26px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:14px;color:var(--soft)}
+.trust span{display:flex;align-items:center;gap:8px}.trust i{width:9px;height:9px;border-radius:50%;background:var(--sage2)}
+.hero>div:first-child{position:relative;z-index:2}
+.board{position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center}
+.pc{position:absolute;width:62.5%;height:62.5%;will-change:transform}
+.pc svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 14px 22px rgba(60,50,20,.18))}
+.pc .t{position:absolute;inset:20% 20%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font:700 clamp(14px,1.6vw,19px)/1.15 "Plus Jakarta Sans",sans-serif;gap:8px}
+.pc .t svg{width:34px;height:34px;filter:none}
+.done{position:absolute;inset:-6%;border-radius:40px;border:2px dashed var(--sage2);opacity:0;transition:opacity .4s}
+.hint{position:absolute;left:50%;bottom:24px;translate:-50% 0;font-size:13px;color:var(--soft);display:flex;gap:8px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;align-content:center;gap:18px}.board{width:min(78vw,330px);order:-1}.hero p{margin:12px 0 18px}.trust{display:none}}
+</style>
+<section id="topo" aria-label="Apresentação">
+<div class="hero">
+ <div>
+  <h1>Psicologia e psicopedagogia para crianças, adolescentes e adultos em São Vicente</h1>
+  <p>Cada pessoa se desenvolve no seu tempo. A gente ajuda a juntar as peças: avaliação, terapia e acompanhamento escolar no mesmo lugar.</p>
+  <a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar.">Conversar no WhatsApp</a>
+  <div class="trust"><span><i></i>Psicóloga · CRP 06/19554J</span><span><i></i>Presencial e online</span><span><i></i>Centro de São Vicente</span></div>
+ </div>
+ <div class="board" id="board"><div class="done" id="done"></div></div>
+ <div class="hint" id="hint" aria-hidden="true">Role para montar ↓</div>
+</div>
+</section>
+
+<style>
+.mq{position:relative;z-index:3;padding:34px 0;overflow:hidden;background:var(--bg)}
+.strip{display:flex;white-space:nowrap;width:max-content;padding:14px 0;font:700 clamp(18px,2.4vw,28px) "Plus Jakarta Sans",sans-serif}
+.strip span{display:inline-flex;align-items:center;gap:22px;padding-right:22px}
+.strip span::after{content:"";width:12px;height:12px;border-radius:50% 0;background:currentColor;opacity:.6}
+.s1{background:var(--sage);color:#fff;rotate:-2deg;width:110vw;margin-left:-5vw}
+.s2{background:var(--or);color:#fff;rotate:1.5deg;width:110vw;margin-left:-5vw;margin-top:-6px}
+</style>
+<div class="mq" aria-hidden="true"><div class="s1"><div class="strip" id="m1"></div></div><div class="s2"><div class="strip" id="m2"></div></div></div>
+
+<style>
+#portas{padding:60px 0 40px;position:relative;z-index:2}
+.head{max-width:640px;margin-bottom:34px}.head p{color:var(--soft);font-size:18px;margin:12px 0 0}
+.door{position:sticky;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:center;min-height:62vh;border-radius:36px;padding:clamp(26px,4vw,56px);margin-bottom:6vh;transform-origin:50% 0;box-shadow:0 -10px 40px rgba(60,50,20,.10)}
+.door h3{font-size:clamp(26px,3.4vw,40px)}.door p{font-size:18px;margin:14px 0 22px;max-width:520px}
+.door ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.door li{background:rgba(255,255,255,.16);border-radius:16px;padding:12px 16px;font-weight:500}
+.d1{top:96px;background:var(--sage);color:#fff}.d2{top:116px;background:var(--bg2);color:#333}.d2 li{background:#fff}.d3{top:136px;background:var(--teal);color:#fff}
+.door .btn{background:#fff;color:var(--sage)}.d2 .btn{background:var(--or2);color:#fff}.d3 .btn{color:var(--teal)}
+@media(max-width:760px){.door{grid-template-columns:1fr;min-height:auto}}
+</style>
+<section id="portas" class="wrap" aria-label="Para quem é">
+ <div class="head"><h2>Por onde você quer começar?</h2><p>Escolha a porta que mais parece com o seu momento.</p></div>
+ <article class="door d1"><div><h3>Meu filho precisa de ajuda</h3><p>Dificuldade na escola, atenção, comportamento ou suspeita de TDAH e TEA. Começamos entendendo o que está por trás.</p><a class="btn" href="#sinais">Ver os sinais →</a></div><ul><li>Avaliação neuropsicológica</li><li>Psicoterapia infantil (TCC)</li><li>Psicopedagogia e reforço escolar</li><li>Orientação para os pais</li></ul></article>
+ <article class="door d2"><div><h3>Eu preciso de um espaço para mim</h3><p>Ansiedade, luto, sobrecarga ou fobias. Psicoterapia para adolescentes e adultos, presencial ou online.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20psicoterapia.">Falar com a psicóloga</a></div><ul><li>Terapia Cognitivo-Comportamental</li><li>Sessões presenciais e online</li><li>Plano individual</li></ul></article>
+ <article class="door d3"><div><h3>A escola pediu uma avaliação</h3><p>Investigamos atenção, memória, linguagem e aprendizagem, e conversamos com a escola sobre os próximos passos.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Neuroavalia%C3%A7%C3%A3o.">Entender a avaliação</a></div><ul><li>Investigação de TDAH e TEA</li><li>Devolutiva com a família</li><li>Contato com a escola</li></ul></article>
+</section>
+
+<style>
+#sinais{background:var(--bg2);padding:90px 0;position:relative;z-index:3;border-radius:44px 44px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.chip{min-height:48px;padding:10px 18px;border-radius:99px;border:2px solid var(--sage2);background:var(--card);color:var(--ink);font:500 16px Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.chip[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:#fff;transform:scale(1.03)}
+.sum{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.sum p{margin:0;font-weight:600}
+</style>
+<section id="sinais" aria-label="Sinais">
+<div class="wrap">
+ <div class="head"><h2>Você reconhece algum destes sinais?</h2><p>Toque nos que fazem sentido. A gente leva a sua lista para a conversa no WhatsApp.</p></div>
+ <div class="chips" id="chips"></div>
+ <div class="sum"><a class="btn" id="send" href="#">Enviar minha lista</a><p id="count">Nenhum sinal escolhido ainda.</p></div>
+</div>
+</section>
+
+<style>
+#passos{padding:100px 0;position:relative;background:var(--bg);z-index:3}
+.track{position:relative;display:grid;gap:70px;padding-left:80px;margin-top:40px}
+.vine{position:absolute;left:18px;top:0;width:44px;height:100%}
+.step h3{margin-bottom:8px}.step p{margin:0;color:var(--soft);max-width:560px;font-size:17px}
+.step{position:relative;opacity:.25;transform:translateX(20px);transition:opacity .5s,transform .5s}
+.step.on{opacity:1;transform:none}
+.step::before{content:"";position:absolute;left:-71px;top:2px;width:26px;height:26px;border-radius:50% 0;background:var(--or);rotate:45deg;scale:0;transition:scale .4s cubic-bezier(.34,1.56,.64,1)}
+.step.on::before{scale:1}
+</style>
+<section id="passos" aria-label="Como funciona"><div class="wrap">
+ <div class="head"><h2>Como funciona o primeiro contato</h2><p>Sem pressa e sem complicação.</p></div>
+ <div class="track" id="track">
+  <svg class="vine" id="vine" preserveAspectRatio="none" viewBox="0 0 44 1000" aria-hidden="true"><path id="vp" d="M22 0 C 40 120, 4 220, 22 340 S 40 560, 22 680 S 4 880, 22 1000" fill="none" stroke="#779467" stroke-width="4" stroke-linecap="round"/></svg>
+  <div class="step"><h3>Você manda uma mensagem</h3><p>Conta em poucas palavras o que está acontecendo. Respondemos no WhatsApp e tiramos as primeiras dúvidas.</p></div>
+  <div class="step"><h3>Conversa inicial</h3><p>Entendemos a história, a rotina e o que preocupa. Daí sai a indicação: terapia, avaliação ou psicopedagogia.</p></div>
+  <div class="step"><h3>Plano individual</h3><p>Objetivos claros, frequência combinada e, quando faz sentido, contato com a escola.</p></div>
+  <div class="step"><h3>Acompanhamento</h3><p>Devolutivas para a família e ajustes no plano ao longo do caminho.</p></div>
+ </div>
+</div></section>
+
+<style>
+#servicos{position:relative;z-index:3}
+.panel{position:sticky;top:72px;min-height:calc(100vh - 72px);display:flex;align-items:center;border-radius:44px 44px 0 0;transform-origin:50% 0}
+.panel .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;width:100%}
+.panel h2{font-size:clamp(32px,5vw,58px)}.panel p{font-size:19px;max-width:520px;margin:18px 0 26px}
+.panel ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.panel li{display:flex;gap:12px;align-items:flex-start;font-size:17px;font-weight:500}
+.panel li::before{content:"";flex:none;width:14px;height:14px;margin-top:6px;border-radius:50% 0;background:currentColor;opacity:.7}
+.p1{background:var(--sage);color:#fff}.p2{background:#FDF7DB;color:#333}.p3{background:var(--teal);color:#fff}.p4{background:var(--or);color:#fff}.p5{background:#F3EFE2;color:#333}
+.panel .btn{background:#fff;color:#333}.p2 .btn,.p5 .btn{background:var(--or2);color:#fff}
+@media(max-width:760px){.panel .wrap{grid-template-columns:1fr;gap:16px;padding-top:40px;padding-bottom:40px}.panel p{font-size:17px}}
+</style>
+<section id="servicos" aria-label="Serviços">
+ <div class="panel p1"><div class="wrap"><div><h2>Psicoterapia</h2><p>Um espaço seguro para entender emoções e criar novas formas de lidar com o dia a dia. Abordagem cognitivo-comportamental para crianças, adolescentes e adultos.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20psicoterapia.">Agendar psicoterapia</a></div><ul><li>Ansiedade, luto, burnout e fobias</li><li>Crises de comportamento e irritabilidade</li><li>Experiência com TDAH, TEA e agressividade</li><li>Online para adolescentes e adultos</li></ul></div></div>
+ <div class="panel p2"><div class="wrap"><div><h2>Avaliação neuropsicológica</h2><p>Investigação de atenção, memória, linguagem e funções cognitivas para apoiar o diagnóstico de TDAH, TEA e outras condições.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Neuroavalia%C3%A7%C3%A3o.">Agendar avaliação</a></div><ul><li>Entrevista com a família</li><li>Sessões de avaliação</li><li>Devolutiva e relatório</li><li>Orientação para a escola</li></ul></div></div>
+ <div class="panel p3"><div class="wrap"><div><h2>Psicopedagogia</h2><p>Para quem se distrai, não termina as tarefas ou tem dificuldade com leitura, escrita e cálculo.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Psicopedagogia.">Falar com a psicopedagoga</a></div><ul><li>Dislexia e discalculia</li><li>Atraso na alfabetização</li><li>Plano individual e contato com a escola</li><li>Relatórios de acompanhamento</li></ul></div></div>
+ <div class="panel p4"><div class="wrap"><div><h2>Reforço escolar</h2><p>Organização da rotina de estudos, apoio nas tarefas e preparação para provas, com foco na autonomia.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Refor%C3%A7o%20Escolar.">Saber sobre o reforço</a></div><ul><li>Apoio nas tarefas de casa</li><li>Preparação para provas</li><li>Rotina de estudos</li><li>Mais independência</li></ul></div></div>
+ <div class="panel p5"><div class="wrap"><div><h2>Orientação parental</h2><p>Estratégias práticas para rotina, crises e comportamento, para os pais se sentirem mais seguros em casa.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Orienta%C3%A7%C3%A3o%20parental.">Quero orientação</a></div><ul><li>Manejo de comportamento</li><li>Rotina e combinados</li><li>Como agir nas crises</li><li>Desenvolvimento infantil</li></ul></div></div>
+</section>
+
+<style>
+#equipe{position:relative;z-index:4;background:var(--bg);padding:100px 0;border-radius:44px 44px 0 0;margin-top:-44px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px}
+.pro{background:var(--card);border-radius:32px;overflow:hidden;border:1px solid var(--line)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;font:800 64px "Plus Jakarta Sans",sans-serif;color:#fff}
+.pro div.c{padding:24px 26px 28px}.pro p{margin:8px 0 0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tags span{font-size:13px;padding:6px 12px;border-radius:99px;background:var(--bg2);color:#333}
+</style>
+<section id="equipe" aria-label="Equipe"><div class="wrap">
+ <div class="head"><h2>Quem atende você</h2><p>Duas especialistas em desenvolvimento, do diagnóstico ao dia a dia na escola.</p></div>
+ <div class="team">
+  <article class="pro"><div class="ph" style="background:linear-gradient(135deg,var(--sage),var(--teal))">L</div><div class="c"><h3>Letícia · Psicóloga e neuropsicóloga</h3><p>CRP 06/19554J. Psicoterapia (TCC), avaliação neuropsicológica e orientação parental.</p><div class="tags"><span>ABA</span><span>Autismo</span><span>Manejo de crises</span><span>CAA</span></div></div></article>
+  <article class="pro"><div class="ph" style="background:linear-gradient(135deg,var(--or),var(--leaf))">T</div><div class="c"><h3>Thalia · Neuropsicopedagoga</h3><p>Dificuldades de aprendizagem, atraso na alfabetização, atenção e organização.</p><div class="tags"><span>Alfabetização</span><span>Educação inclusiva</span><span>ABA</span><span>CAA</span></div></div></article>
+ </div>
+ <p class="note" style="margin-top:18px">Exemplo de layout: aqui entram as fotos reais e o nome completo de cada profissional.</p>
+</div></section>
+
+<style>
+#avaliacoes{background:var(--sage);color:#fff;padding:80px 0;position:relative;z-index:4}
+.rv{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.big{font:800 clamp(56px,9vw,110px)/1 "Plus Jakarta Sans",sans-serif}
+.stars{color:#F3D27A;font-size:28px;letter-spacing:4px}
+#avaliacoes .btn{background:#fff;color:var(--sage)}
+</style>
+<section id="avaliacoes" aria-label="Avaliações"><div class="wrap rv">
+ <div><div class="big">5,0</div><div class="stars" aria-label="5 estrelas">★★★★★</div><p style="margin:8px 0 0;font-size:18px">24 avaliações de famílias no Google</p></div>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ser%20e%20Crescer%20Psicopedagoga%20e%20Psic%C3%B3loga%20S%C3%A3o%20Vicente">Ler as avaliações no Google</a>
+</div></section>
+
+<style>
+#duvidas{padding:100px 0;background:var(--bg);position:relative;z-index:4}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font:700 18px "Plus Jakarta Sans",sans-serif}
+summary::after{content:"+";font-size:26px;color:var(--or);transition:rotate .3s}
+details[open] summary::after{rotate:45deg}
+details p{margin:0 0 18px;color:var(--soft);max-width:760px}
+</style>
+<section id="duvidas" aria-label="Dúvidas"><div class="wrap">
+ <div class="head"><h2>Dúvidas frequentes</h2></div>
+ <div id="faq"></div>
+</div></section>
+
+<style>
+footer{background:#2F3D27;color:#EDEBDF;padding:70px 0 40px;position:relative;z-index:4}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:30px}
+footer h3{color:#fff;margin-bottom:10px}footer p{margin:0 0 6px}
+footer .btn{margin-top:14px}
+.legal{margin-top:46px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;opacity:.8;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer id="contato"><div class="wrap">
+ <div class="fg">
+  <div><h3>Vamos conversar?</h3><p>Resposta pelo WhatsApp.</p><a class="btn" href="https://wa.me/5513991094877?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar.">Agendar no WhatsApp</a><p style="margin-top:10px">(13) 99109-4877</p></div>
+  <div><h3>Onde estamos</h3><p>Rua Benjamin Constant, 61</p><p>Centro, São Vicente · SP</p><p>Atendimento presencial e online</p></div>
+  <div><h3>Horário</h3><p>Segunda a sexta, 8h às 20h</p><p>Sábado, 8h às 17h</p></div>
+ </div>
+ <div class="legal"><span>Ser e Crescer · Psicologia e Psicopedagogia · Psicóloga CRP 06/19554J</span><span>Atendimento particular</span></div>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), ease=t=>1-Math.pow(1-t,3);
+
+/* ---------- quebra-cabeça ---------- */
+const S=100, T=0.24;
+function edge(x0,y0,x1,y1,t){
+  if(!t) return `L${x1} ${y1}`;
+  const dx=x1-x0, dy=y1-y0, nx=dy, ny=-dx;
+  const p=(u,v)=>`${(x0+dx*u+nx*v*t).toFixed(1)} ${(y0+dy*u+ny*v*t).toFixed(1)}`;
+  return `L${p(.36,0)} C${p(.40,.09)} ${p(.28,.26)} ${p(.5,.26)} C${p(.72,.26)} ${p(.6,.09)} ${p(.64,0)} L${x1} ${y1}`;
+}
+function piece(top,right,bottom,left){
+  return `M0 0 ${edge(0,0,S,0,top)} ${edge(S,0,S,S,right)} ${edge(S,S,0,S,bottom)} ${edge(0,S,0,0,left)} Z`;
+}
+const ic={
+ head:'<path d="M12 3a7 7 0 0 0-4 12.7V20h7v-3h2a2 2 0 0 0 2-2v-2l1.5-.5L19 10a7 7 0 0 0-7-7z"/>',
+ search:'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',
+ pencil:'<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>'
+};
+const P=[
+ {n:'Psicoterapia',e:[0,1,-1,0],c:'#4F6C3E',f:'#fff',i:'head',x:0,y:0,sx:-70,sy:-40,r:-28},
+ {n:'Avaliação',e:[0,0,1,-1],c:'#D25525',f:'#fff',i:'search',x:1,y:0,sx:60,sy:-55,r:24},
+ {n:'Psicopedagogia',e:[1,-1,0,0],c:'#B5B870',f:'#2b2b26',i:'book',x:0,y:1,sx:-55,sy:60,r:20},
+ {n:'Reforço escolar',e:[-1,0,0,1],c:'#5C8C7B',f:'#fff',i:'pencil',x:1,y:1,sx:70,sy:50,r:-22}
+];
+const board=$('#board');
+board.insertAdjacentHTML('beforeend',P.map((p,k)=>`<div class="pc" style="left:${p.x*37.5}%;top:${p.y*37.5}%"><svg viewBox="${-S*T} ${-S*T} ${S*(1+2*T)} ${S*(1+2*T)}" aria-hidden="true"><path d="${piece(...p.e)}" fill="${p.c}" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/></svg><div class="t" style="color:${p.f}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[p.i]}</svg>${p.n}</div></div>`).join(''));
+const pcs=$$('.pc');
+
+/* ---------- faixas infinitas ---------- */
+const words=['Ansiedade','TDAH','Autismo (TEA)','Dislexia','Alfabetização','Rotina de estudos','Luto','Crises de comportamento','Orientação aos pais','Discalculia'];
+const fill=el=>{const h=words.map(w=>`<span>${w}</span>`).join('');el.innerHTML=h+h+h};
+fill($('#m1'));fill($('#m2'));
+let off=0,last=scrollY,dir=1;
+
+/* ---------- sinais ---------- */
+const sig=['Se distrai com facilidade','Não termina as tarefas','Dificuldade para ler ou escrever','Notas caindo na escola','Crises de choro ou raiva','Ansiedade ou medos','Dificuldade para fazer amigos','A escola pediu avaliação','Suspeita de TDAH','Suspeita de autismo','Depende de alguém para estudar','Eu mesmo(a) estou sobrecarregado(a)'];
+const chips=$('#chips'),send=$('#send'),count=$('#count'),on=new Set();
+chips.innerHTML=sig.map((s,i)=>`<button class="chip" type="button" id="s${i}" aria-pressed="false">${s}</button>`).join('');
+function upd(){
+  const l=[...on].map(i=>sig[i]);
+  count.textContent=l.length?`${l.length} ${l.length>1?'sinais escolhidos':'sinal escolhido'}.`:'Nenhum sinal escolhido ainda.';
+  const msg='Olá, vim do site. Percebi estes sinais:\n'+(l.length?l.map(x=>'• '+x).join('\n'):'(ainda não escolhi)')+'\nGostaria de conversar.';
+  send.href='https://wa.me/5513991094877?text='+encodeURIComponent(msg);
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const i=+b.id.slice(1);on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));upd()});
+upd();
+
+/* ---------- FAQ ---------- */
+const faq=[
+ ['Vocês atendem por convênio?','No momento o atendimento é particular. Os valores são combinados na primeira conversa pelo WhatsApp.'],
+ ['A partir de que idade vocês atendem?','Crianças, adolescentes e adultos. Na conversa inicial indicamos o atendimento mais adequado para cada idade.'],
+ ['Quanto tempo leva uma avaliação neuropsicológica?','Depende de cada caso. Normalmente envolve entrevista com a família, algumas sessões de avaliação e uma devolutiva com relatório.'],
+ ['Tem atendimento online?','Sim, a psicoterapia para adolescentes e adultos pode ser online.'],
+ ['Vocês conversam com a escola?','Sim. Quando faz sentido, o plano inclui contato com a escola e orientações para os professores.']
+];
+$('#faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ---------- scroll ---------- */
+const topo=$('#topo'),done=$('#done'),hint=$('#hint'),doors=$$('.door'),panels=$$('.panel'),steps=$$('.step'),track=$('#track'),vp=$('#vp');
+const L=vp.getTotalLength();vp.style.strokeDasharray=L;
+function frame(){
+  const y=scrollY, vh=innerHeight;
+  /* puzzle */
+  const r=topo.getBoundingClientRect();
+  const p=RM?1:cl((-r.top)/(r.height-vh*.9));
+  pcs.forEach((el,k)=>{
+    const d=P[k], q=ease(cl(p*1.25-k*.07));
+    const m=innerWidth<860?.55:1, tx=d.sx*m*(1-q), ty=d.sy*m*(1-q), rot=d.r*(1-q), s=.8+.2*q;
+    el.style.transform=`translate(${tx}%,${ty}%) rotate(${rot}deg) scale(${s})`;
+    el.style.opacity=.35+.65*cl(q*1.6);
+  });
+  done.style.opacity=p>.97?1:0; hint.style.opacity=p>.1?0:1;
+  /* marquee */
+  dir=y>last?1:y<last?-1:dir; last=y; off=(off+dir*1.4)%1000;
+  const w=$('#m1').scrollWidth/3;
+  $('#m1').style.transform=`translateX(${-((y*.35+off)%w)}px)`;
+  $('#m2').style.transform=`translateX(${-w+((y*.35+off)%w)}px)`;
+  /* portas: a de baixo encolhe quando a próxima sobe */
+  doors.forEach((d,i)=>{const n=doors[i+1];if(!n){d.style.transform='';return}
+    const k=cl(1-(n.getBoundingClientRect().top-d.getBoundingClientRect().top)/(vh*.6));
+    d.style.transform=`scale(${1-k*.06})`;d.style.filter=`brightness(${1-k*.18})`});
+  /* serviços em sanduíche */
+  panels.forEach((d,i)=>{const n=panels[i+1];if(!n){d.style.transform='';return}
+    const k=cl(1-n.getBoundingClientRect().top/vh);
+    d.style.transform=`scale(${1-k*.08})`;d.style.filter=`brightness(${1-k*.3})`});
+  /* trepadeira */
+  const tr=track.getBoundingClientRect(), vpr=cl((vh*.75-tr.top)/tr.height);
+  vp.style.strokeDashoffset=L*(1-vpr);
+  steps.forEach(s=>s.classList.toggle('on',s.getBoundingClientRect().top<vh*.75));
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
