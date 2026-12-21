@@ -43,12 +43,12 @@ nav ul a{text-decoration:none}nav .btn{min-height:44px;font-size:15px;padding:0 
 <style>
 #topo{height:290vh;position:relative}
 .hero{position:sticky;top:72px;height:calc(100vh - 72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;max-width:1240px;margin:0 auto;padding:0 20px}
-.hero h1{font-size:clamp(32px,4.6vw,54px);font-weight:800}
+.hero h1{font-size:min(clamp(32px,4.6vw,54px),6.4vh);font-weight:800}
 .hero p{font-size:clamp(16px,1.5vw,19px);color:var(--soft);max-width:520px;margin:18px 0 26px}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:14px;color:var(--soft)}
 .trust span{display:flex;align-items:center;gap:8px}.trust i{width:9px;height:9px;border-radius:50%;background:var(--sage2)}
 .hero>div:first-child{position:relative;z-index:2}
-.board{position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center}
+.board{position:relative;aspect-ratio:1;width:min(100%,520px,64vh);justify-self:center}
 .pc{position:absolute;will-change:transform}
 .pc .tint{opacity:.55;transition:opacity .3s}.board.full .pc .tint{opacity:0}
 .pc .t span{padding:6px 12px;border-radius:99px;font-size:clamp(12px,1.3vw,15px);box-shadow:0 6px 14px rgba(0,0,0,.18);transition:opacity .4s}.board.full .pc .t span{opacity:0}
