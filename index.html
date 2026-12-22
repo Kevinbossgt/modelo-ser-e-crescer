@@ -664,7 +664,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)closePop()});
 function loadMap(){const m=$('#map');if(m.dataset.on)return;m.dataset.on=1;
  const css=document.createElement('link');css.rel='stylesheet';css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';document.head.appendChild(css);
  const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
- sc.onload=()=>{const LL=[-23.9637878,-46.3851408];const map=L.map(m,{scrollWheelZoom:false,zoomControl:true,attributionControl:true}).setView(LL,17);
+ sc.onload=()=>{const L=window.L;const LL=[-23.9637878,-46.3851408];const map=L.map(m,{scrollWheelZoom:false,zoomControl:true,attributionControl:true}).setView(LL,17);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
   const pinHtml=`<div class="bpin"><svg viewBox="0 0 64 80" width="56" height="70" aria-hidden="true"><path d="M32 78C32 78 6 50 6 30a26 26 0 0 1 52 0c0 20-26 48-26 48Z" fill="#151C14" stroke="#F2C14E" stroke-width="2.5"/><path d="M20 18h9c0-4 6-4 6 0h9v9c4 0 4 6 0 6v9h-9c0 4-6 4-6 0h-9v-9c-4 0-4-6 0-6z" fill="#779467"/><path d="M24 34c3-3 8-6 16-7" stroke="#F2C14E" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Ser&amp;Crescer<small>Andar 25 · Sala 2511</small></span></div>`;
   L.marker(LL,{icon:L.divIcon({className:'',html:pinHtml,iconSize:[56,70],iconAnchor:[28,68]}),title:'Ser e Crescer'}).addTo(map)
